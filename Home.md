@@ -1,0 +1,3 @@
+To sum up, the emergence of Touch Station AI not only allows painting enthusiasts to enjoy a more convenient and smooth painting experience, but also allows people across different fields to quickly create unique images. Although AI still cannot be as creative as humans, the technology it leverages is a major innovation. With the continuous advancement of technology, I believe that future site-touching AI will become more mature, and the future of artificial intelligence will become even better.
+
+I think it will become popular. This technology is convenient and helps us draw better. I am very excited about this.
